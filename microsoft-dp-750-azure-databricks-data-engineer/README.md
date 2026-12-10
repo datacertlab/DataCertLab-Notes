@@ -43,12 +43,6 @@ time is longer, because it also covers the instructions, the candidate agreement
 screen at the end. Microsoft does not publish which exams contain interactive components such as
 labs, by policy; you are told when you register, and again on the screens before the exam starts.
 
-<!-- dcl:links:details — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
-> 🎯 **Ready to test yourself?** The **[DataCertLab DP-750 Practice Tests on Udemy](https://www.udemy.com/course/dcl-microsoft-azure-databricks-data-engg-dp-750-practice-tests/?referralCode=F0423FA4F1CF10EFCE2F)** are built from the same exam blueprint as these notes, with a full explanation for every question.
-
-<!-- /dcl:links:details -->
-
 ---
 
 ## How it is scored
@@ -329,21 +323,3 @@ including this one.
 - [Exam duration and exam experience](https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience) — seat time, breaks, question formats
 - [Exam sandbox](https://aka.ms/examdemo) — the formats, in the real interface
 - [Azure Databricks documentation](https://learn.microsoft.com/en-us/azure/databricks/) — the product itself
-
-<!-- dcl:links:end — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
----
-
-## 🎯 Practice for the DP-750 exam
-
-The **DataCertLab DP-750 Practice Tests** are built from the same blueprint as these notes, and every question comes with a full explanation. Read a domain, test yourself on it, then go back to whatever your wrong answers point at.
-
-👉 [Take the practice tests on Udemy](https://www.udemy.com/course/dcl-microsoft-azure-databricks-data-engg-dp-750-practice-tests/?referralCode=F0423FA4F1CF10EFCE2F)
-
-> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
-
-Learn → Practice → Review → Improve
-
-[All certifications](../README.md)
-
-<!-- /dcl:links:end -->

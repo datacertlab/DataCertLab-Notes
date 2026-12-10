@@ -56,7 +56,7 @@ vary by exam. Use that range for rough planning, and plan on the clock, not on a
 
 <!-- dcl:links:details — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
 
-> 🎯 **Practice tests for AZ-900 are coming soon.** · [All certifications](../README.md)
+> 🎯 **Ready to test yourself?** The **[DataCertLab AZ-900 Practice Tests on Udemy](https://www.udemy.com/course/dcl-az-900-microsoft-azure-fundamentals-practice-tests-sb/?referralCode=5A7E38D021E880571E3C)** are built from the same exam blueprint as these notes, with a full explanation for every question.
 
 <!-- /dcl:links:details -->
 
@@ -365,3 +365,21 @@ including this one.
 - [New name for Azure Active Directory](https://learn.microsoft.com/en-us/entra/fundamentals/new-name): the Microsoft Entra renames
 - [Explore the pricing calculator](https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/3-compare-pricing-total-cost-of-ownership-calculators): the TCO Calculator retirement
 - [Exam sandbox](https://aka.ms/examdemo): every question format, interactively
+
+<!-- dcl:links:end — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
+
+---
+
+## 🎯 Practice for the AZ-900 exam
+
+The **DataCertLab AZ-900 Practice Tests** are built from the same blueprint as these notes, and every question comes with a full explanation. Read a domain, test yourself on it, then go back to whatever your wrong answers point at.
+
+👉 [Take the practice tests on Udemy](https://www.udemy.com/course/dcl-az-900-microsoft-azure-fundamentals-practice-tests-sb/?referralCode=5A7E38D021E880571E3C)
+
+> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
+
+Learn → Practice → Review → Improve
+
+[All certifications](../README.md)
+
+<!-- /dcl:links:end -->

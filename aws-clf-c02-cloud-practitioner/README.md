@@ -48,12 +48,6 @@ Chinese. AWS's certification page states that the Italian and German versions wi
 The certification is valid for three years. AWS's certification page also notes that once you hold
 one AWS certification, you get half off the price of your next AWS exam.
 
-<!-- dcl:links:details — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
-> 🎯 **Ready to test yourself?** The **[DataCertLab CLF-C02 Practice Tests on Udemy](https://www.udemy.com/course/dcl-aws-certified-cloud-practitioner-clf-c02-practice-tests-h/?referralCode=DA02CE650CD9F2496E94)** are built from the same exam blueprint as these notes, with a full explanation for every question.
-
-<!-- /dcl:links:details -->
-
 ---
 
 ## How it is scored
@@ -353,21 +347,3 @@ including this one.
 - [AWS Certified Cloud Practitioner certification page](https://aws.amazon.com/certification/certified-cloud-practitioner/) — duration, cost, languages, delivery, validity
 - [AWS Support plans](https://aws.amazon.com/premiumsupport/plans/) — the current plan lineup
 - [AWS Skill Builder](https://skillbuilder.aws/) — the official practice question set and exam prep training
-
-<!-- dcl:links:end — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
----
-
-## 🎯 Practice for the CLF-C02 exam
-
-The **DataCertLab CLF-C02 Practice Tests** are built from the same blueprint as these notes, and every question comes with a full explanation. Read a domain, test yourself on it, then go back to whatever your wrong answers point at.
-
-👉 [Take the practice tests on Udemy](https://www.udemy.com/course/dcl-aws-certified-cloud-practitioner-clf-c02-practice-tests-h/?referralCode=DA02CE650CD9F2496E94)
-
-> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
-
-Learn → Practice → Review → Improve
-
-[All certifications](../README.md)
-
-<!-- /dcl:links:end -->

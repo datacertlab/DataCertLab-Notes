@@ -671,22 +671,6 @@ Genie is under active development and its commercial terms carry dates that will
 discovery-and-governance framing, which is what the objective tests. Do not memorise pricing or
 availability details.
 
-<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
----
-
-## 🎯 Test Your Knowledge
-
-Covered the domain? Test yourself with the DataCertLab DP-750 Practice Tests, then use the traps below as your last check.
-
-👉 [Practice on Udemy](https://www.udemy.com/course/dcl-microsoft-azure-databricks-data-engg-dp-750-practice-tests/?referralCode=F0423FA4F1CF10EFCE2F)
-
-> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
-
-Learn → Practice → Review → Improve
-
-<!-- /dcl:links:practice -->
-
 ## Traps worth carrying into the exam
 
 - **RDD and R rule out two things, not one.** Standard access mode and serverless both lack them,
@@ -736,6 +720,6 @@ Learn → Practice → Review → Improve
 
 ---
 
-[🎯 DP-750 Practice Tests on Udemy](https://www.udemy.com/course/dcl-microsoft-azure-databricks-data-engg-dp-750-practice-tests/?referralCode=F0423FA4F1CF10EFCE2F) · [← DP-750 exam overview](README.md) · [All certifications](../README.md)
+[← DP-750 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

@@ -504,22 +504,6 @@ respond. 3. Using the review output to retrain the model. 4. User-feedback mecha
 AI decision transparency.*
 </details>
 
-<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
----
-
-## 🎯 Test Your Knowledge
-
-Covered the domain? Test yourself with the DataCertLab AIF-C01 Practice Tests, then use the traps below as your last check.
-
-👉 [Practice on Udemy](https://www.udemy.com/course/dcl-aws-certified-ai-practitioner-aif-c01-practice-tests/?referralCode=9F455BD5CACE13156124)
-
-> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
-
-Learn → Practice → Review → Improve
-
-<!-- /dcl:links:practice -->
-
 ---
 
 ## Traps worth carrying into the exam
@@ -562,6 +546,6 @@ scenario is describing. These are the pairs that decide it.
 
 ---
 
-[🎯 AIF-C01 Practice Tests on Udemy](https://www.udemy.com/course/dcl-aws-certified-ai-practitioner-aif-c01-practice-tests/?referralCode=9F455BD5CACE13156124) · [← AIF-C01 exam overview](README.md) · [All certifications](../README.md)
+[← AIF-C01 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

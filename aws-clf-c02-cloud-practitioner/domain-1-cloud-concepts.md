@@ -473,22 +473,6 @@ replicated at low cost without manual effort, and test environments exist only w
 (4) Usage aggregated across hundreds of thousands of customers, which lowers pay-as-you-go prices.
 </details>
 
-<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
----
-
-## 🎯 Test Your Knowledge
-
-Covered the domain? Test yourself with the DataCertLab CLF-C02 Practice Tests, then use the traps below as your last check.
-
-👉 [Practice on Udemy](https://www.udemy.com/course/dcl-aws-certified-cloud-practitioner-clf-c02-practice-tests-h/?referralCode=DA02CE650CD9F2496E94)
-
-> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
-
-Learn → Practice → Review → Improve
-
-<!-- /dcl:links:practice -->
-
 ---
 
 ## Traps worth carrying into the exam
@@ -532,6 +516,6 @@ than any summary, including this one. The availability and naming notices were c
 
 ---
 
-[🎯 CLF-C02 Practice Tests on Udemy](https://www.udemy.com/course/dcl-aws-certified-cloud-practitioner-clf-c02-practice-tests-h/?referralCode=DA02CE650CD9F2496E94) · [← CLF-C02 exam overview](README.md) · [All certifications](../README.md)
+[← CLF-C02 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

@@ -600,22 +600,6 @@ engagement** and the guide's own term **task engineering**.
 > whether the business objective was met. When a stem asks how to tell if the application
 > delivered value, the answer is a business metric, not a model metric.
 
-<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
----
-
-## 🎯 Test Your Knowledge
-
-Covered the domain? Test yourself with the DataCertLab AIF-C01 Practice Tests, then use the traps below as your last check.
-
-👉 [Practice on Udemy](https://www.udemy.com/course/dcl-aws-certified-ai-practitioner-aif-c01-practice-tests/?referralCode=9F455BD5CACE13156124)
-
-> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
-
-Learn → Practice → Review → Improve
-
-<!-- /dcl:links:practice -->
-
 ---
 
 ## Traps worth carrying into the exam
@@ -659,6 +643,6 @@ every question below is decided by one distinction.
 
 ---
 
-[🎯 AIF-C01 Practice Tests on Udemy](https://www.udemy.com/course/dcl-aws-certified-ai-practitioner-aif-c01-practice-tests/?referralCode=9F455BD5CACE13156124) · [← AIF-C01 exam overview](README.md) · [All certifications](../README.md)
+[← AIF-C01 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

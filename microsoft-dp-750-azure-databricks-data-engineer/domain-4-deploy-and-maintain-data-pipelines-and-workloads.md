@@ -785,22 +785,6 @@ Bin-packing is idempotent, so runs against unchanged data achieve nothing while 
 processor-intensive compute. Daily is the documented starting point, adjusted from there.
 </details>
 
-<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
----
-
-## 🎯 Test Your Knowledge
-
-Covered the domain? Test yourself with the DataCertLab DP-750 Practice Tests, then use the traps below as your last check.
-
-👉 [Practice on Udemy](https://www.udemy.com/course/dcl-microsoft-azure-databricks-data-engg-dp-750-practice-tests/?referralCode=F0423FA4F1CF10EFCE2F)
-
-> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
-
-Learn → Practice → Review → Improve
-
-<!-- /dcl:links:practice -->
-
 ## Traps worth carrying into the exam
 
 - **There are six `Run if` conditions, not three.** And the unmet state differs: `Upstream failed`
@@ -843,6 +827,6 @@ Learn → Practice → Review → Improve
 
 ---
 
-[🎯 DP-750 Practice Tests on Udemy](https://www.udemy.com/course/dcl-microsoft-azure-databricks-data-engg-dp-750-practice-tests/?referralCode=F0423FA4F1CF10EFCE2F) · [← DP-750 exam overview](README.md) · [All certifications](../README.md)
+[← DP-750 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

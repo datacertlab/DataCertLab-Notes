@@ -552,22 +552,6 @@ are granted, and a **consumer project** asks for access.
 - Access can be narrowed with **row filters** and **column filters**, for example rows where
   `region = 'Europe'` for staff in Europe.
 
-<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
----
-
-## 🎯 Test Your Knowledge
-
-Covered the domain? Test yourself with the DataCertLab DEA-C01 Practice Tests, then use the traps below as your last check.
-
-👉 [Practice on Udemy](https://www.udemy.com/course/dcl-aws-certified-data-engineer-associate-dea-c01-practice-tests-l/?referralCode=392B50FE4751AD55C1B6)
-
-> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
-
-Learn → Practice → Review → Improve
-
-<!-- /dcl:links:practice -->
-
 ---
 
 ## Traps worth carrying into the exam
@@ -618,6 +602,6 @@ Learn → Practice → Review → Improve
 
 ---
 
-[🎯 DEA-C01 Practice Tests on Udemy](https://www.udemy.com/course/dcl-aws-certified-data-engineer-associate-dea-c01-practice-tests-l/?referralCode=392B50FE4751AD55C1B6) · [← DEA-C01 exam overview](README.md) · [All certifications](../README.md)
+[← DEA-C01 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

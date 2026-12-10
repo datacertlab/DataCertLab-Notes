@@ -466,6 +466,22 @@ lift-and-shift migration. (4) SaaS. (5) IaaS, because you manage the operating s
 everything above it.
 </details>
 
+<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
+
+---
+
+## 🎯 Test Your Knowledge
+
+Covered the domain? Test yourself with the DataCertLab AZ-900 Practice Tests, then use the traps below as your last check.
+
+👉 [Practice on Udemy](https://www.udemy.com/course/dcl-az-900-microsoft-azure-fundamentals-practice-tests-sb/?referralCode=5A7E38D021E880571E3C)
+
+> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
+
+Learn → Practice → Review → Improve
+
+<!-- /dcl:links:practice -->
+
 ---
 
 ## Traps worth carrying into the exam
@@ -493,6 +509,6 @@ everything above it.
 
 ---
 
-[← AZ-900 exam overview](README.md) · [All certifications](../README.md)
+[🎯 AZ-900 Practice Tests on Udemy](https://www.udemy.com/course/dcl-az-900-microsoft-azure-fundamentals-practice-tests-sb/?referralCode=5A7E38D021E880571E3C) · [← AZ-900 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

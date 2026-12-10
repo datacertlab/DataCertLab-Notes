@@ -62,12 +62,6 @@ available behind the Help button during the exam. AWS publishes [the same list](
 in advance. For example, *Amazon EKS* may appear instead of *Amazon Elastic Kubernetes Service*, and
 *Amazon Keyspaces* instead of *Amazon Keyspaces (for Apache Cassandra)*.
 
-<!-- dcl:links:details — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
-> 🎯 **Ready to test yourself?** The **[DataCertLab DEA-C01 Practice Tests on Udemy](https://www.udemy.com/course/dcl-aws-certified-data-engineer-associate-dea-c01-practice-tests-l/?referralCode=392B50FE4751AD55C1B6)** are built from the same exam blueprint as these notes, with a full explanation for every question.
-
-<!-- /dcl:links:details -->
-
 ---
 
 ## How it is scored
@@ -388,21 +382,3 @@ including this one.
 - [Exam guide revisions](https://docs.aws.amazon.com/aws-certification/latest/data-engineer-associate-01/dea-01-revisions.html) — what changed in version 1.1
 - [AWS Certified Data Engineer - Associate certification page](https://aws.amazon.com/certification/certified-data-engineer-associate/) — duration, cost, languages, delivery, validity, short service names
 - [AWS Skill Builder](https://skillbuilder.aws/) — the official practice question set, pretest, practice exam and exam prep plan
-
-<!-- dcl:links:end — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
-
----
-
-## 🎯 Practice for the DEA-C01 exam
-
-The **DataCertLab DEA-C01 Practice Tests** are built from the same blueprint as these notes, and every question comes with a full explanation. Read a domain, test yourself on it, then go back to whatever your wrong answers point at.
-
-👉 [Take the practice tests on Udemy](https://www.udemy.com/course/dcl-aws-certified-data-engineer-associate-dea-c01-practice-tests-l/?referralCode=392B50FE4751AD55C1B6)
-
-> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
-
-Learn → Practice → Review → Improve
-
-[All certifications](../README.md)
-
-<!-- /dcl:links:end -->

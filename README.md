@@ -19,13 +19,13 @@
 | Vendor | Certification | Exam code | Free study notes | Practice tests |
 |---|---|---|---|---|
 | Anthropic | Claude Certified Developer – Foundations | CCDV-F | [Notes](anthropic-ccdv-f-claude-developer-foundations/) | [Udemy](https://www.udemy.com/course/dcl-claude-certified-developer-foundation-ccdv-f-practicetests/?referralCode=85B66ABCE3A954014F27) |
-| AWS | AWS Certified AI Practitioner | AIF-C01 | [Notes](aws-aif-c01-ai-practitioner/) | [Udemy](https://www.udemy.com/course/dcl-aws-certified-ai-practitioner-aif-c01-practice-tests/?referralCode=9F455BD5CACE13156124) |
-| AWS | AWS Certified Cloud Practitioner | CLF-C02 | [Notes](aws-clf-c02-cloud-practitioner/) | [Udemy](https://www.udemy.com/course/dcl-aws-certified-cloud-practitioner-clf-c02-practice-tests-h/?referralCode=DA02CE650CD9F2496E94) |
-| AWS | AWS Certified Data Engineer – Associate | DEA-C01 | [Notes](aws-dea-c01-data-engineer-associate/) | [Udemy](https://www.udemy.com/course/dcl-aws-certified-data-engineer-associate-dea-c01-practice-tests-l/?referralCode=392B50FE4751AD55C1B6) |
-| Databricks | Databricks Certified Data Engineer Associate | — | [Notes](databricks-data-engineer-associate/) | [Udemy](https://www.udemy.com/course/dcl-databricks-certified-data-engineer-associate-practice-tests/?referralCode=51EF7E17B2DAA59CD76A&couponCode=DATABRICKS-DEA-100) · 🎟️ Free for the first 100 learners: `DATABRICKS-DEA-100` (until 1 December 2026) |
+| AWS | AWS Certified AI Practitioner | AIF-C01 | [Notes](aws-aif-c01-ai-practitioner/) | — |
+| AWS | AWS Certified Cloud Practitioner | CLF-C02 | [Notes](aws-clf-c02-cloud-practitioner/) | — |
+| AWS | AWS Certified Data Engineer – Associate | DEA-C01 | [Notes](aws-dea-c01-data-engineer-associate/) | — |
+| Databricks | Databricks Certified Data Engineer Associate | — | [Notes](databricks-data-engineer-associate/) | [Udemy](https://www.udemy.com/course/dcl-databricks-certified-data-engineer-associate-practice-tests/?referralCode=51EF7E17B2DAA59CD76A) |
 | Databricks | Databricks Certified Data Engineer Professional | — | [Notes](databricks-data-engineer-professional/) | [Udemy](https://www.udemy.com/course/dcl-databricks-cert-data-engineer-professional-practice-tests-j/?referralCode=DF8F25ECC65ED8F29F5F) |
-| Microsoft | Microsoft Certified: Azure Fundamentals | AZ-900 | [Notes](microsoft-az-900-azure-fundamentals/) | Coming soon |
-| Microsoft | Microsoft Certified: Azure Databricks Data Engineer Associate | DP-750 | [Notes](microsoft-dp-750-azure-databricks-data-engineer/) | [Udemy](https://www.udemy.com/course/dcl-microsoft-azure-databricks-data-engg-dp-750-practice-tests/?referralCode=F0423FA4F1CF10EFCE2F) |
+| Microsoft | Microsoft Certified: Azure Fundamentals | AZ-900 | [Notes](microsoft-az-900-azure-fundamentals/) | [Udemy](https://www.udemy.com/course/dcl-az-900-microsoft-azure-fundamentals-practice-tests-sb/?referralCode=5A7E38D021E880571E3C) |
+| Microsoft | Microsoft Certified: Azure Databricks Data Engineer Associate | DP-750 | [Notes](microsoft-dp-750-azure-databricks-data-engineer/) | — |
 | Microsoft | Microsoft Certified: Fabric Analytics Engineer Associate | DP-600 | [Notes](microsoft-dp-600-fabric-analytics-engineer/) | [Udemy](https://www.udemy.com/course/dcl-microsoft-fabric-analytics-engineer-dp-600-practice-tests/?referralCode=3BEE7DC3943313C5FB6E) |
 | Microsoft | Microsoft Certified: Fabric Data Engineer Associate | DP-700 | [Notes](microsoft-dp-700-fabric-data-engineer/) | [Udemy](https://www.udemy.com/course/dcl-microsoft-fabric-data-engineer-dp-700-practice-tests/?referralCode=7C3CC3E8CB02A0C92F23) |
 
