@@ -24,6 +24,7 @@
 | AWS | AWS Certified Data Engineer – Associate | DEA-C01 | [Notes](aws-dea-c01-data-engineer-associate/) | — |
 | Databricks | Databricks Certified Data Engineer Associate | — | [Notes](databricks-data-engineer-associate/) | [Udemy](https://www.udemy.com/course/dcl-databricks-certified-data-engineer-associate-practice-tests/?referralCode=51EF7E17B2DAA59CD76A) |
 | Databricks | Databricks Certified Data Engineer Professional | — | [Notes](databricks-data-engineer-professional/) | [Udemy](https://www.udemy.com/course/dcl-databricks-cert-data-engineer-professional-practice-tests-j/?referralCode=DF8F25ECC65ED8F29F5F) |
+| Databricks | Databricks Certified Machine Learning Associate | — | [Notes](databricks-machine-learning-associate/) | Coming soon |
 | Microsoft | Microsoft Certified: Azure Fundamentals | AZ-900 | [Notes](microsoft-az-900-azure-fundamentals/) | [Udemy](https://www.udemy.com/course/dcl-az-900-microsoft-azure-fundamentals-practice-tests-sb/?referralCode=5A7E38D021E880571E3C) |
 | Microsoft | Microsoft Certified: Power Platform Fundamentals | PL-900 | [Notes](microsoft-pl-900-power-platform-fundamentals/) | Coming soon |
 | Microsoft | Microsoft Certified: Azure Databricks Data Engineer Associate | DP-750 | [Notes](microsoft-dp-750-azure-databricks-data-engineer/) | — |
