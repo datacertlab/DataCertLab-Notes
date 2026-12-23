@@ -140,11 +140,12 @@ ALTER TABLE main.sales.orders UNSET MANAGED;
 Adding `MOVE` or `COPY` to an external conversion fails, and omitting both when converting a
 foreign table fails as well. Each raises a named error telling you which form to use.
 
-The prerequisites differ by source type, and the permission is the half that catches people.
+The prerequisites differ by source type, and the permissions are the half that catches people.
 Both paths need Delta Lake format and Databricks Runtime 17.3 long-term support (LTS) or above
-or serverless compute. Converting an **external** table then requires **ownership of the table**.
-Converting a **foreign** table requires **owner or `MANAGE`** on it plus `CREATE` on the external
-location, and only Hive metastore and Glue federated tables can be converted at all. Databricks
+or serverless compute, and both need **ownership of the table or `MANAGE`** on it. `SELECT` and
+`MODIFY` are not enough. A **foreign** table also needs `USE CATALOG` and `USE SCHEMA` on its
+parents, and `MOVE` needs `CREATE EXTERNAL TABLE` on the external location that covers the source
+path. Only Hive metastore and Glue federated tables can be converted at all. Databricks
 recommends that readers and writers of the source table use Databricks Runtime 15.4 LTS or above.
 
 Three windows govern what happens afterwards, and they are different numbers for different things:

@@ -47,7 +47,7 @@ this domain, and none of them is negotiable.
 | Finished runs count graph | How many runs finished, and the top error types | 48 hours |
 | Run history in Lakeflow Jobs | What happened on a given run | 60 days |
 | Compute metrics | Hardware and Spark load on a cluster | 30 days |
-| System tables in the `lakeflow` schema | Trends across every job in the account | 365 days |
+| System tables in the `lakeflow` schema | Trends across every job in the account | 395 days |
 
 The 60-day figure is the one that catches people. A question that asks you to compare this
 quarter against last quarter cannot be answered from the run history view at all, no matter how
@@ -56,8 +56,8 @@ Databricks recommends exporting run results before they expire if you need them 
 
 Two details on those system tables are examinable. The schema was previously called `workflow`
 and the content of both is identical, so older material naming the old schema is not wrong, just
-old. And the 365-day window is not absolute: the most recent record for each job and task is kept
-even when it is older than a year, so the latest row per entity never disappears.
+old. And the 395-day window is not absolute: the most recent record for each job and task is kept
+even when it is older than that, so the latest row per entity never disappears.
 
 The two timeline tables are the ones to know by name. `job_run_timeline` tracks job runs and
 their metadata, `job_task_run_timeline` tracks task runs, and both carry the start and end of the
@@ -72,7 +72,7 @@ execution rather than the run as a whole.
 2. Which two system tables hold job-run and task-run timeline information?
 3. How long does the finished-runs graph look back?
 
-**Answers.** 1. The system tables in the `lakeflow` schema, which retain 365 days; run history
+**Answers.** 1. The system tables in the `lakeflow` schema, which retain 395 days; run history
 keeps 60 days, so six months of comparison is not there to read. 2. `job_run_timeline` and
 `job_task_run_timeline`; the task-level one is where task-specific execution detail lives.
 3. 48 hours.
