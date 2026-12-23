@@ -224,7 +224,9 @@ Power Platform supports privacy and compliance with a few named resources. The M
 
 Data residency comes from environments. An environment targets a geographic region, and the Dataverse data in it stays in that region.
 
-Microsoft Purview is where admins act. They run data subject requests (DSRs) there, finding, exporting or deleting a person's data in Dataverse and other Power Platform stores. Purview also holds activity logs for Power Apps, Power Automate, Power Pages, Copilot Studio, Dataverse, connectors and admin actions. Security and compliance teams use them to investigate unusual activity, prove an audit trail and track configuration changes.
+A person can ask for their data to be found, exported or deleted. This is a data subject request (DSR). Admins follow the guidance for the product that stores the data, and Dataverse has its own guidance for this.
+
+Microsoft Purview holds activity logs for Power Apps, Power Automate, Power Pages, Copilot Studio, Dataverse, connectors and admin actions. Security and compliance teams use them to investigate unusual activity, prove an audit trail and track configuration changes.
 
 For accessibility, canvas apps support keyboard navigation and screen readers. The Accessibility checker in Power Apps Studio finds accessibility issues, including screen-reader and keyboard problems, and explains each one with a suggested fix. Across the platform, Microsoft targets conformance with the Web Content Accessibility Guidelines (WCAG).
 
