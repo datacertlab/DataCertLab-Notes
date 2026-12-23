@@ -246,7 +246,7 @@ Answers: (1) A SQL alert task succeeds whenever the alert evaluates; branch on t
 
 The Jobs UI answers questions about runs **you are looking at now**. The Jobs & Pipelines list shows each job's trigger and the result of its last five runs. The Runs tab shows runs from the last 60 days, including those started by tools such as Airflow, with a count of finished runs and the five most frequent error types. Runs submitted through `runs/submit` have no saved job, so **you cannot find them by job name**; filter by run identifier (ID), run-as user or start time.
 
-A job's matrix view shows each run and each task as cells, coloured by status. Green is success, red failure, pink skipped and yellow waiting for retry. A run that exceeds the expected completion time shows a warning. Click a failed task to see its output and error, and repair the run to re-run only the unsuccessful tasks and their dependents. For history beyond 60 days, or across the account, query `system.lakeflow` instead; its jobs tables keep 365 days of history free and hold one region's data.
+A job's matrix view shows each run and each task as cells, coloured by status. Green is success, red failure, pink skipped and yellow waiting for retry. A run that exceeds the expected completion time shows a warning. Click a failed task to see its output and error, and repair the run to re-run only the unsuccessful tasks and their dependents. For history beyond 60 days, or across the account, query `system.lakeflow` instead; its jobs tables keep 395 days of history free and hold one region's data.
 
 Notifications are where the traps are.
 

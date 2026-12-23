@@ -161,7 +161,7 @@ A Unity Catalog Python UDF runs in a secure, isolated environment with no access
 
 The pandas UDF type follows the shape of the work. A Series to Series UDF vectorises a scalar operation and must return a Series of the same length. An Iterator of Series UDF suits work that needs state initialised once, such as loading a model for every batch. A Series to scalar UDF is an aggregation.
 
-One correctness rule surprises people. Spark SQL **does not guarantee the order in which subexpressions are evaluated**, so `WHERE s IS NOT NULL AND my_udf(s) > 1` can still pass nulls to the UDF. Make the UDF null-aware, or call it inside `IF` or `CASE WHEN`.
+One correctness rule surprises people. Spark SQL **does not guarantee the order in which subexpressions are evaluated**, so `WHERE s IS NOT NULL AND my_udf(s) > 1` can still pass nulls to the UDF. Wrapping the call in `IF` or `CASE WHEN` does not prevent this either. Make the UDF null-aware: check for null inside the function.
 
 <details>
 <summary><b>Self-check — UDFs</b></summary>
