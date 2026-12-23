@@ -54,7 +54,7 @@ Databricks sizes target files by table size, smaller for small tables and larger
 2. A dimension's surrogate key is `sha2(customer_id)`, and clustering on it skips almost nothing. Why?
 3. A table uses auto compaction. Does it still need `OPTIMIZE`?
 
-Answers: (1) No; under 1 TB do not partition, and customer is high cardinality; cluster on date and customer instead. (2) Hash keys are random, so related rows scatter across files. (3) Yes; auto compaction and optimized writes do not replace `OPTIMIZE`, especially above 1 TB.
+Answers: (1) No; under 1 TB do not partition, and customer is high cardinality; cluster on date and customer instead. (2) A hash key is not order-preserving, so related rows scatter across files. (3) Yes; auto compaction and optimized writes do not replace `OPTIMIZE`, especially above 1 TB.
 </details>
 
 ---
@@ -148,7 +148,7 @@ FROM gold.sales_metrics
 GROUP BY region;
 ```
 
-Every measure must be wrapped in `MEASURE()`, so `SELECT *` does not work. A metric view cannot be joined directly at query time; put its query in a common table expression (CTE) and join the result. Creating one needs `SELECT` on the source plus `CREATE TABLE` and `USE SCHEMA` in the target schema, and `CREATE VIEW ... WITH METRICS LANGUAGE YAML` defines it in SQL.
+Every measure must be wrapped in `MEASURE()`, so `SELECT *` does not work. To join results you have already aggregated, put the metric view query in a common table expression (CTE) and join the CTE. Joining a metric view directly to another table at query time is in Beta, and each measure still needs `MEASURE()`. Creating one needs `SELECT` on the source plus `CREATE TABLE` and `USE SCHEMA` in the target schema, and `CREATE VIEW ... WITH METRICS LANGUAGE YAML` defines it in SQL.
 
 **Materialization makes metric views fast.** A metric view can declare materializations, which are materialized views at chosen granularities. The optimizer rewrites matching queries to read them and falls back to the source otherwise. Materialization needs serverless compute for its pipelines and Databricks Runtime 17.3 or above. In relaxed mode the rewrite does not check freshness, so align the refresh schedule with the source pipeline. A metric view cannot be materialized if it or its sources use row filters, column masks or ABAC policies. A result computed once as the owner would bypass each user's restrictions.
 
@@ -191,7 +191,7 @@ Learn → Practice → Review → Improve
 - Primary and foreign keys are not enforced; `RELY` is trusted, not checked.
 - Databricks recommends star or snowflake schemas over 3NF for new models.
 - Materialized views pre-compute one query; metric views define measures for any grouping.
-- Wrap measures in `MEASURE()`, and join metric views through a CTE.
+- Wrap measures in `MEASURE()`, and join aggregated metric view results through a CTE.
 - No materialization over row filters, masks or ABAC policies.
 
 <!-- dcl:links:footer — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->

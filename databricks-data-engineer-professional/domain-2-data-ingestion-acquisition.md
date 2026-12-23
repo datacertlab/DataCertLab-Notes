@@ -131,7 +131,7 @@ Apache Iceberg is an open table format that, like Delta Lake, gives atomic, cons
 | Writes from Databricks | Yes | No; read-only, through Lakehouse Federation |
 | Maintenance | Unity Catalog handles snapshot expiration and file compaction | The outside catalog's job |
 
-Managed Iceberg tables also feed streaming tables that load from Kafka and cloud storage. External engines reach every Iceberg table in Unity Catalog through the Iceberg REST Catalog API, for reads and writes, but **they cannot read Unity Catalog views**.
+Managed Iceberg tables also feed streaming tables that load from Kafka and cloud storage. External engines reach every Iceberg table in Unity Catalog through the Iceberg REST Catalog API, for reads and writes. In Beta, they can also query Unity Catalog views built over Iceberg-compatible tables.
 
 ---
 

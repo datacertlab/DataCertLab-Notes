@@ -452,10 +452,10 @@ Serverless jobs need a Unity Catalog workspace and run in standard access mode. 
 | | Performance optimized | Standard |
 |---|---|---|
 | Startup | Fast, from warm compute | 4 to 6 minutes |
-| Cost | Higher | Fewer DBUs, same billing SKU |
+| Cost | Higher | Fewer DBUs, so lower |
 | Available for | Notebooks, jobs, pipelines | Jobs and pipelines only |
 
-A Databricks unit (DBU) is the billing measure, and both modes share one stock-keeping unit (SKU). Standard mode can cut costs by up to 70%. A continuous job running a pipeline can use Standard; the pipeline's own continuous mode cannot.
+A Databricks unit (DBU) is the billing measure, and standard mode consumes fewer DBUs, so it costs less. A continuous job running a pipeline can use Standard; the pipeline's own continuous mode cannot.
 
 High-memory notebook tasks, in Public Preview, raise a serverless notebook's read-eval-print loop (REPL) memory from 16 GB to 32 GB at a higher rate. It does not enlarge the Spark session, and it applies only to notebook tasks.
 

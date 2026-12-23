@@ -64,7 +64,7 @@ Predictive optimization runs maintenance on managed tables so that you do not ha
 
 The operations run on serverless compute for jobs, billed under a serverless jobs stock-keeping unit (SKU), so predictive optimization is not free. The `system.storage.predictive_optimization_operations_history` table records what it ran, on which tables, and the estimated Databricks units (DBUs) it used. When it skips a table, `DESCRIBE TABLE EXTENDED ... AS JSON` and the History tab in Catalog Explorer show why, with skipped runs labelled Not applied.
 
-It needs the Premium plan and works only on Unity Catalog managed tables, never on external tables. New accounts have it on by default. You can enable it for an account, a catalog, a schema or a table, and each level inherits from its parent unless you override it:
+It needs the Premium plan and works only on Unity Catalog managed tables, never on external tables. It is on by default. You can enable it for an account, a catalog, a schema or a table, and each level inherits from its parent unless you override it:
 
 ```sql
 ALTER CATALOG sales ENABLE PREDICTIVE OPTIMIZATION;
@@ -129,7 +129,7 @@ Deletion vectors also enable **row-level concurrency**. Two writers that change 
 
 ### Liquid clustering
 
-Liquid clustering replaces partitioning and `ZORDER`. It is generally available for Delta tables and in Public Preview for Apache Iceberg tables. It groups data by clustering keys, so filters on those keys skip files. Unlike partitions, you can change the keys at any time without rewriting existing data. Databricks recommends it for every new table, including streaming tables and materialized views.
+Liquid clustering replaces partitioning and `ZORDER`. It is generally available for Delta tables and for managed Apache Iceberg tables. It groups data by clustering keys, so filters on those keys skip files. Unlike partitions, you can change the keys at any time without rewriting existing data. Databricks recommends it for every new table, including streaming tables and materialized views.
 
 ```sql
 CREATE TABLE sales.core.orders (order_id BIGINT, customer_id BIGINT, order_date DATE)
@@ -385,7 +385,7 @@ Learn → Practice → Review → Improve
 
 - Managed tables stay in your cloud account and remain open to external engines.
 - Dropping an external table leaves its files; dropping a managed table deletes them after recovery.
-- `SET MANAGED` converts an external table in place; `MOVE` and `COPY` are for foreign tables.
+- `SET MANAGED` converts an external table and keeps its name, grants and history; `MOVE` and `COPY` are for foreign tables.
 - Predictive optimization runs `OPTIMIZE`, `VACUUM` and `ANALYZE` on managed tables only, on billed serverless compute.
 - Raise `delta.deletedFileRetentionDuration` before predictive optimization if you need longer time travel.
 - Turn off scheduled `OPTIMIZE` jobs once predictive optimization is on.

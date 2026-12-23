@@ -86,7 +86,7 @@ The **matrix view** in a job's Runs tab shows each task's history, so a failed o
 
 **A repair re-runs each task from the beginning.** Databricks does not make tasks idempotent, so a task that appended part of its output before failing will append it again. Write such tasks with overwrite or `MERGE`. Some repair details matter:
 
-- **Shared job clusters.** If tasks share a job cluster, the repair gets a new one, named for example `my_job_cluster_v1`.
+- **Shared job clusters.** Repairing a finished run creates a new job cluster, named for example `my_job_cluster_v1`. Only a repair of a run still in progress can reuse one that is running.
 - **Duration.** It spans the first run's start to the last repair's end.
 - **Disabled tasks.** These are left out unless listed in `rerun_tasks`.
 - **Parameters.** Values entered for one repair can be cleared on the next to restore the originals.
@@ -113,7 +113,7 @@ Answers: (1) Tasks three, four and five, with the current settings. (2) No; repa
 
 ## Debug pipelines and streams
 
-A Lakeflow pipeline records its health in its **event log**, a hidden Delta table in the pipeline's default catalog and schema. It does not appear in Catalog Explorer, and by default only the pipeline's run-as user can query it, through `event_log()`. To share it, create a view over it rather than granting the table. To monitor many pipelines at once, Databricks recommends the `pipeline_events` system table, in Beta. The fields you query most often are:
+A Lakeflow pipeline records its health in its **event log**, a hidden Delta table in the pipeline's default catalog and schema. It does not appear in Catalog Explorer, and by default only the pipeline's run-as user can query it, through `event_log()`. To share it, create a view over it rather than granting the table. To monitor many pipelines at once, Databricks recommends the `pipeline_events` system table. The fields you query most often are:
 
 - **Expectation results** are in `details:flow_progress.data_quality.expectations`, and dropped records in `details:flow_progress.data_quality`.
 - **Backlog** is in `details:flow_progress.metrics.backlog_bytes`, on `flow_progress` events.
@@ -195,7 +195,7 @@ Modes are optional shortcuts. Presets can change their defaults, and a setting o
 
 Because variables are fixed at deploy time, give a run its values through job parameters, and set variables the same way for deploy and run. A `lookup` variable resolves a named cluster, warehouse or similar object to its ID, and fails if the name matches none or several. Substitutions such as `${bundle.target}` and `${workspace.current_user.userName}` fill in values from the deployment context. `validate --output json` shows the resolved values.
 
-**Run production as a service principal.** `run_as` separates the identity that deploys from the identity that runs. Databricks calls a service principal for production targets the most secure choice, and non-admins can set `run_as` only to themselves. Permissions can be declared at top level for every resource, which Databricks recommends, or on individual resources, but never both for the same principal. For production, deploy into a read-only folder so non-admins cannot edit what was deployed.
+**Run production as a service principal.** `run_as` separates the identity that deploys from the identity that runs. Databricks calls a service principal for production targets the most secure choice, and non-admins can set `run_as` only to themselves. Permissions can be declared at top level for every resource, which Databricks recommends, or on individual resources. When one principal appears in both, the resource-level permission wins for that resource, even if the top-level one is higher. For production, deploy into a read-only folder so non-admins cannot edit what was deployed.
 
 <details>
 <summary><b>Self-check — bundles</b></summary>

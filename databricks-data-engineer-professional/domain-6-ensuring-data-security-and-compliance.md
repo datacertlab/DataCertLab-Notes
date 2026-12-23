@@ -79,7 +79,7 @@ Denials inherit the same way. Two things do not inherit. Grants on the metastore
 
 Workspace objects use their own ACLs. Workspace admins have `CAN MANAGE` on everything, creators get `CAN MANAGE` on what they create, and objects in a folder inherit the folder's settings. A job has one owner, never a group. **A job started with Run Now runs with the owner's permissions**, not those of the person who clicked. Driver logs on classic compute are not scrubbed of secrets, so only `CAN MANAGE` holders can read them by default.
 
-Store credentials in a secret scope instead of code. Align scopes to applications or roles, not people. Anyone who can read a secret can still see its value, however much the output is redacted.
+Store credentials as Databricks secrets instead of code, so notebooks, jobs and functions use the value without it appearing in the code. Secrets live in workspace secret scopes or, as securable objects, in Unity Catalog.
 
 <details>
 <summary><b>Self-check — privileges</b></summary>

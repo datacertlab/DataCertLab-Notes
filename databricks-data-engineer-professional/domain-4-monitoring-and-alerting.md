@@ -39,7 +39,7 @@ flowchart TD
 
 ## Attribute cost with the billing tables
 
-System tables are a Databricks-hosted store of the account's operational data, in the `system` catalog. **They are free to use**; you pay only for the compute that queries them. They are not a real-time feed: data is updated throughout the day, so a very recent event may not appear yet. Access goes through Unity Catalog. An admin who is both account admin and metastore admin has access by default, and anyone else needs `USE CATALOG` on `system` plus `USE SCHEMA` and `SELECT` on the schemas. You read them from a Unity Catalog workspace, but they include every workspace in the account. Most tables are regional, holding data for the workspaces in one cloud region, while billable usage is global. Databricks deletes old records from system tables, so a stream that reads one should set `skipChangeCommits` to true; otherwise those deletes break it.
+System tables are a Databricks-hosted store of the account's operational data, in the `system` catalog. **They are free to use**; you pay for the compute that queries them, and for storage only if you keep their data beyond 395 days. They are not a real-time feed: data is updated throughout the day, so a very recent event may not appear yet. Access goes through Unity Catalog. Account admins have access by default. Anyone else, including a metastore admin who is not an account admin, needs `USE CATALOG` on `system` plus `USE SCHEMA` and `SELECT` on the schemas. You read them from a Unity Catalog workspace, but they include every workspace in the account. Most tables are regional, holding data for the workspaces in one cloud region, while billable usage is global. Databricks deletes old records from system tables, so a stream that reads one should set `skipChangeCommits` to true; otherwise those deletes break it.
 
 `system.billing.usage` records consumption, not money, and its records are typically available within 12 hours. The columns that answer cost questions:
 
@@ -98,7 +98,7 @@ WHERE result_state IS NOT NULL
 GROUP BY ALL;
 ```
 
-The other operational tables each cover a defined slice. `system.compute.clusters` keeps the history of classic cluster configurations, and `node_timeline` records utilization minute by minute. **The classic compute tables hold nothing for serverless compute or SQL warehouses.** For those, `system.query.history` records queries from SQL warehouses, serverless notebooks and jobs, and pipelines, though only admins can read it by default. Databricks recommends a dynamic view to share it. `system.compute.warehouse_events` records each time a warehouse starts, stops, runs or scales, which suits an alert on a warehouse running too long.
+The other operational tables each cover a defined slice. `system.compute.clusters` keeps the history of classic cluster configurations, and `node_timeline` records utilization minute by minute. **The classic compute tables hold nothing for serverless compute or SQL warehouses.** For those, `system.query.history` records queries from SQL warehouses, serverless notebooks and jobs, and pipelines, though only account admins can read it by default. `system.compute.warehouse_events` records each time a warehouse starts, stops, runs or scales, which suits an alert on a warehouse running too long.
 
 `system.access.audit` records audit events with `service_name`, `action_name`, `request_params` and the identities involved. Some `request_params` keys that hold SQL definitions are hidden unless you are an account admin or in the `databricks_pii_access` group. Alerts have their own tables too. `system.alert.alerts` keeps each alert's configuration over time, and `system.alert.alert_evaluation_history` keeps a row per evaluation.
 
@@ -165,7 +165,7 @@ The event log is **the ground truth for a pipeline**, what the guide calls the A
 CREATE VIEW event_log_raw AS SELECT * FROM event_log('a1b2c3d4-5678-90ab-cdef-1234567890ab');
 ```
 
-Databricks recommends a view like this before you change privileges, rather than sharing the table itself. **Do not delete the event log or its schema**, because the pipeline can then fail to update. For many pipelines at once, Databricks recommends the `pipeline_events` system table, in Beta, which covers every pipeline in a region.
+Databricks recommends a view like this before you change privileges, rather than sharing the table itself. **Do not delete the event log or its schema**, because the pipeline can then fail to update. For many pipelines at once, Databricks recommends the `pipeline_events` system table, which covers every pipeline in a region.
 
 Every row has an `event_type`, and the `details` column is JSON whose shape depends on it, read with the `:` operator.
 
@@ -228,7 +228,7 @@ flowchart TD
     C -->|"OK"| E["Publish<br/>tables"]
 ```
 
-Two data quality features feed alerts without per-table code. **Anomaly detection**, in Public Preview, watches every table in a schema for freshness and completeness. Freshness asks whether a commit is unusually late, and completeness whether the last 24 hours wrote fewer rows than history predicts. Enabling it needs `MANAGE` on the schema or catalog, and it neither changes the tables nor slows the jobs that write them. Its results land in `system.data_quality_monitoring.table_results`, and alert rules scoped to a catalog or schema notify when a table turns unhealthy. **Data profiling** captures summary statistics and drift of a table's data over time, and a profile alert is an ordinary SQL alert on a query over the profile's metrics or drift table.
+Two data quality features feed alerts without per-table code. **Anomaly detection** watches every table in a schema for freshness and completeness. Freshness asks whether a commit is unusually late, and completeness whether the last 24 hours wrote fewer rows than history predicts. Enabling it needs `MANAGE` on the schema or catalog, and it neither changes the tables nor slows the jobs that write them. Its results land in `system.data_quality_monitoring.table_results`, and alert rules scoped to a catalog or schema notify when a table turns unhealthy. **Data profiling** captures summary statistics and drift of a table's data over time, and a profile alert is an ordinary SQL alert on a query over the profile's metrics or drift table.
 
 <details>
 <summary><b>Self-check — alerts</b></summary>
