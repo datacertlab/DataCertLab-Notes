@@ -27,6 +27,7 @@
 | Databricks | Databricks Certified Machine Learning Associate | — | [Notes](databricks-machine-learning-associate/) | Coming soon |
 | Microsoft | Microsoft Certified: Azure Fundamentals | AZ-900 | [Notes](microsoft-az-900-azure-fundamentals/) | [Udemy](https://www.udemy.com/course/dcl-az-900-microsoft-azure-fundamentals-practice-tests-sb/?referralCode=5A7E38D021E880571E3C) |
 | Microsoft | Microsoft Certified: Power Platform Fundamentals | PL-900 | [Notes](microsoft-pl-900-power-platform-fundamentals/) | Coming soon |
+| Microsoft | Microsoft Certified: AI Agent Builder Associate | AB-620 | [Notes](microsoft-ab-620-ai-agent-builder-associate/) | Coming soon |
 | Microsoft | Microsoft Certified: Azure Databricks Data Engineer Associate | DP-750 | [Notes](microsoft-dp-750-azure-databricks-data-engineer/) | — |
 | Microsoft | Microsoft Certified: Fabric Analytics Engineer Associate | DP-600 | [Notes](microsoft-dp-600-fabric-analytics-engineer/) | [Udemy](https://www.udemy.com/course/dcl-microsoft-fabric-analytics-engineer-dp-600-practice-tests/?referralCode=3BEE7DC3943313C5FB6E) |
 | Microsoft | Microsoft Certified: Fabric Data Engineer Associate | DP-700 | [Notes](microsoft-dp-700-fabric-data-engineer/) | [Udemy](https://www.udemy.com/course/dcl-microsoft-fabric-data-engineer-dp-700-practice-tests/?referralCode=7C3CC3E8CB02A0C92F23) |
