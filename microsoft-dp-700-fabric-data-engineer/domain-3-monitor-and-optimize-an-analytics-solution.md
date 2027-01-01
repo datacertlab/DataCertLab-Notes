@@ -607,6 +607,6 @@ Learn → Practice → Review → Improve
 
 ---
 
-[🎯 DP-700 Practice Tests on Udemy](https://www.udemy.com/course/dcl-microsoft-fabric-data-engineer-dp-700-practice-tests/?referralCode=7C3CC3E8CB02A0C92F23) · [← DP-700 exam overview](README.md) · [All certifications](../README.md)
+[🎯 DP-700 Practice Tests on Udemy](https://www.udemy.com/course/dcl-microsoft-fabric-data-engineer-dp-700-practice-tests/?referralCode=7C3CC3E8CB02A0C92F23) · [🎬 DP-700 video course on Udemy](https://www.udemy.com/course/dcl-dp-700-microsoft-fabric-data-engineer-quick-exam-prep/?referralCode=395AD6F8998E07DD8212) · [← DP-700 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

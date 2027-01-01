@@ -44,6 +44,8 @@ is not much room to write one off.
 <!-- dcl:links:details — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
 
 > 🎯 **Ready to test yourself?** The **[DataCertLab DP-700 Practice Tests on Udemy](https://www.udemy.com/course/dcl-microsoft-fabric-data-engineer-dp-700-practice-tests/?referralCode=7C3CC3E8CB02A0C92F23)** are built from the same exam blueprint as these notes, with a full explanation for every question.
+>
+> 🎬 **Prefer to watch?** The **[DataCertLab DP-700 video course on Udemy](https://www.udemy.com/course/dcl-dp-700-microsoft-fabric-data-engineer-quick-exam-prep/?referralCode=395AD6F8998E07DD8212)** teaches the same exam in short lectures, with quizzes and 2 practice tests.
 
 <!-- /dcl:links:details -->
 
@@ -282,6 +284,8 @@ objective.*
 The **DataCertLab DP-700 Practice Tests** are built from the same blueprint as these notes, and every question comes with a full explanation. Read a domain, test yourself on it, then go back to whatever your wrong answers point at.
 
 👉 [Take the practice tests on Udemy](https://www.udemy.com/course/dcl-microsoft-fabric-data-engineer-dp-700-practice-tests/?referralCode=7C3CC3E8CB02A0C92F23)
+
+🎬 [Watch the video course on Udemy](https://www.udemy.com/course/dcl-dp-700-microsoft-fabric-data-engineer-quick-exam-prep/?referralCode=395AD6F8998E07DD8212)
 
 > 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
 

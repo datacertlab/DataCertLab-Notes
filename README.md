@@ -30,7 +30,7 @@
 | Microsoft | Microsoft Certified: AI Agent Builder Associate | AB-620 | [Notes](microsoft-ab-620-ai-agent-builder-associate/) | Coming soon |
 | Microsoft | Microsoft Certified: Azure Databricks Data Engineer Associate | DP-750 | [Notes](microsoft-dp-750-azure-databricks-data-engineer/) | — |
 | Microsoft | Microsoft Certified: Fabric Analytics Engineer Associate | DP-600 | [Notes](microsoft-dp-600-fabric-analytics-engineer/) | [Udemy](https://www.udemy.com/course/dcl-microsoft-fabric-analytics-engineer-dp-600-practice-tests/?referralCode=3BEE7DC3943313C5FB6E) |
-| Microsoft | Microsoft Certified: Fabric Data Engineer Associate | DP-700 | [Notes](microsoft-dp-700-fabric-data-engineer/) | [Udemy](https://www.udemy.com/course/dcl-microsoft-fabric-data-engineer-dp-700-practice-tests/?referralCode=7C3CC3E8CB02A0C92F23) |
+| Microsoft | Microsoft Certified: Fabric Data Engineer Associate | DP-700 | [Notes](microsoft-dp-700-fabric-data-engineer/) | [Practice tests](https://www.udemy.com/course/dcl-microsoft-fabric-data-engineer-dp-700-practice-tests/?referralCode=7C3CC3E8CB02A0C92F23) · [Video course](https://www.udemy.com/course/dcl-dp-700-microsoft-fabric-data-engineer-quick-exam-prep/?referralCode=395AD6F8998E07DD8212) |
 
 <!-- /dcl:links:catalog -->
 
