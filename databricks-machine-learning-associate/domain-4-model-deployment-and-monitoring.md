@@ -340,6 +340,22 @@ MonitorMetric(
 A drift metric on top of it refers to the current window as `{{current_df}}` and the comparison window
 as `{{base_df}}`, for example `{{current_df}}.weighted_error - {{base_df}}.weighted_error`.
 
+<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
+
+---
+
+## 🎯 Test Your Knowledge
+
+Covered the domain? Test yourself with the DataCertLab Databricks Machine Learning Associate Practice Tests, then use the traps below as your last check.
+
+👉 [Practice on Udemy](https://www.udemy.com/course/dcl-databricks-cert-machine-learning-associate-practice-tests/?referralCode=FCED0F167E80B3D64AA4)
+
+> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
+
+Learn → Practice → Review → Improve
+
+<!-- /dcl:links:practice -->
+
 ---
 
 ## Traps
@@ -361,6 +377,6 @@ as `{{base_df}}`, for example `{{current_df}}.weighted_error - {{base_df}}.weigh
 
 ---
 
-[← Databricks Machine Learning Associate exam overview](README.md) · [All certifications](../README.md)
+[🎯 Databricks Machine Learning Associate Practice Tests on Udemy](https://www.udemy.com/course/dcl-databricks-cert-machine-learning-associate-practice-tests/?referralCode=FCED0F167E80B3D64AA4) · [🎬 Databricks Machine Learning Associate video course on Udemy](https://www.udemy.com/course/dcl-databricks-machine-learning-associate-exam-prep/?referralCode=CB6DC9135A7FCDFD8981) · [← Databricks Machine Learning Associate exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

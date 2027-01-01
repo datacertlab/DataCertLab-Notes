@@ -71,7 +71,9 @@ the full price each time.
 
 <!-- dcl:links:details — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
 
-> 🎯 **Practice tests for Databricks Machine Learning Associate are coming soon.** · [All certifications](../README.md)
+> 🎯 **Ready to test yourself?** The **[DataCertLab Databricks Machine Learning Associate Practice Tests on Udemy](https://www.udemy.com/course/dcl-databricks-cert-machine-learning-associate-practice-tests/?referralCode=FCED0F167E80B3D64AA4)** are built from the same exam blueprint as these notes, with a full explanation for every question.
+>
+> 🎬 **Prefer to watch?** The **[DataCertLab Databricks Machine Learning Associate video course on Udemy](https://www.udemy.com/course/dcl-databricks-machine-learning-associate-exam-prep/?referralCode=CB6DC9135A7FCDFD8981)** teaches the same exam in short lectures, with quizzes and 2 practice tests.
 
 <!-- /dcl:links:details -->
 
@@ -396,3 +398,23 @@ Stop learning new material. Check the certification page once more for a newer g
 section weights. Run through the names table until each old name brings the new one to mind.
 Reread the list of new topics once, and do two grid-times-folds sums. Then rest: this is a short
 exam of careful choices, and a clear head is worth more than one more page.
+
+<!-- dcl:links:end — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
+
+---
+
+## 🎯 Practice for the Databricks Machine Learning Associate exam
+
+The **DataCertLab Databricks Machine Learning Associate Practice Tests** are built from the same blueprint as these notes, and every question comes with a full explanation. Read a domain, test yourself on it, then go back to whatever your wrong answers point at.
+
+👉 [Take the practice tests on Udemy](https://www.udemy.com/course/dcl-databricks-cert-machine-learning-associate-practice-tests/?referralCode=FCED0F167E80B3D64AA4)
+
+🎬 [Watch the video course on Udemy](https://www.udemy.com/course/dcl-databricks-machine-learning-associate-exam-prep/?referralCode=CB6DC9135A7FCDFD8981)
+
+> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
+
+Learn → Practice → Review → Improve
+
+[All certifications](../README.md)
+
+<!-- /dcl:links:end -->

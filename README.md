@@ -16,7 +16,7 @@
 
 <!-- dcl:links:catalog — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
 
-| Vendor | Certification | Exam code | Free study notes | Practice tests |
+| Vendor | Certification | Exam code | Free study notes | Practice tests and video courses |
 |---|---|---|---|---|
 | Anthropic | Claude Certified Developer – Foundations | CCDV-F | [Notes](anthropic-ccdv-f-claude-developer-foundations/) | [Udemy](https://www.udemy.com/course/dcl-claude-certified-developer-foundation-ccdv-f-practicetests/?referralCode=85B66ABCE3A954014F27) |
 | AWS | AWS Certified AI Practitioner | AIF-C01 | [Notes](aws-aif-c01-ai-practitioner/) | — |
@@ -24,9 +24,9 @@
 | AWS | AWS Certified Data Engineer – Associate | DEA-C01 | [Notes](aws-dea-c01-data-engineer-associate/) | — |
 | Databricks | Databricks Certified Data Engineer Associate | — | [Notes](databricks-data-engineer-associate/) | [Udemy](https://www.udemy.com/course/dcl-databricks-certified-data-engineer-associate-practice-tests/?referralCode=51EF7E17B2DAA59CD76A) |
 | Databricks | Databricks Certified Data Engineer Professional | — | [Notes](databricks-data-engineer-professional/) | [Udemy](https://www.udemy.com/course/dcl-databricks-cert-data-engineer-professional-practice-tests-j/?referralCode=DF8F25ECC65ED8F29F5F) |
-| Databricks | Databricks Certified Machine Learning Associate | — | [Notes](databricks-machine-learning-associate/) | Coming soon |
+| Databricks | Databricks Certified Machine Learning Associate | — | [Notes](databricks-machine-learning-associate/) | [Practice tests](https://www.udemy.com/course/dcl-databricks-cert-machine-learning-associate-practice-tests/?referralCode=FCED0F167E80B3D64AA4) · [Video course](https://www.udemy.com/course/dcl-databricks-machine-learning-associate-exam-prep/?referralCode=CB6DC9135A7FCDFD8981) |
 | Microsoft | Microsoft Certified: Azure Fundamentals | AZ-900 | [Notes](microsoft-az-900-azure-fundamentals/) | [Udemy](https://www.udemy.com/course/dcl-az-900-microsoft-azure-fundamentals-practice-tests-sb/?referralCode=5A7E38D021E880571E3C) |
-| Microsoft | Microsoft Certified: Power Platform Fundamentals | PL-900 | [Notes](microsoft-pl-900-power-platform-fundamentals/) | Coming soon |
+| Microsoft | Microsoft Certified: Power Platform Fundamentals | PL-900 | [Notes](microsoft-pl-900-power-platform-fundamentals/) | [Practice tests](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-practice-tests-k/?referralCode=476A9DB9D3ADC55CD558) · [Video course](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-exam-prep/?referralCode=460CC1C3F4D64A45DBC9) |
 | Microsoft | Microsoft Certified: AI Agent Builder Associate | AB-620 | [Notes](microsoft-ab-620-ai-agent-builder-associate/) | Coming soon |
 | Microsoft | Microsoft Certified: Azure Databricks Data Engineer Associate | DP-750 | [Notes](microsoft-dp-750-azure-databricks-data-engineer/) | — |
 | Microsoft | Microsoft Certified: Fabric Analytics Engineer Associate | DP-600 | [Notes](microsoft-dp-600-fabric-analytics-engineer/) | [Udemy](https://www.udemy.com/course/dcl-microsoft-fabric-analytics-engineer-dp-600-practice-tests/?referralCode=3BEE7DC3943313C5FB6E) |

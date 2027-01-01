@@ -191,6 +191,22 @@ The guide names creating AI-powered apps by using the new vibe experience in Pow
 
 > **Current state.** Microsoft is retiring Power Apps Vibe at the end of 2026, and makers move its apps to Copilot Studio or Copilot Cowork. **This does not change the exam answer.** The vibe experience is named in the current exam guide. Answer from what it does: one AI workspace where plan, data and app are built together from a description.
 
+<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
+
+---
+
+## 🎯 Test Your Knowledge
+
+Covered the domain? Test yourself with the DataCertLab PL-900 Practice Tests, then use the traps below as your last check.
+
+👉 [Practice on Udemy](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-practice-tests-k/?referralCode=476A9DB9D3ADC55CD558)
+
+> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
+
+Learn → Practice → Review → Improve
+
+<!-- /dcl:links:practice -->
+
 ---
 
 ## Traps worth carrying into the exam
@@ -209,6 +225,6 @@ The guide names creating AI-powered apps by using the new vibe experience in Pow
 
 ---
 
-[← PL-900 exam overview](README.md) · [All certifications](../README.md)
+[🎯 PL-900 Practice Tests on Udemy](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-practice-tests-k/?referralCode=476A9DB9D3ADC55CD558) · [🎬 PL-900 video course on Udemy](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-exam-prep/?referralCode=460CC1C3F4D64A45DBC9) · [← PL-900 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

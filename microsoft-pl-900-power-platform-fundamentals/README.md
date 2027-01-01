@@ -40,7 +40,9 @@ it works, not to write formulas or code.
 
 <!-- dcl:links:details — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
 
-> 🎯 **Practice tests for PL-900 are coming soon.** · [All certifications](../README.md)
+> 🎯 **Ready to test yourself?** The **[DataCertLab PL-900 Practice Tests on Udemy](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-practice-tests-k/?referralCode=476A9DB9D3ADC55CD558)** are built from the same exam blueprint as these notes, with a full explanation for every question.
+>
+> 🎬 **Prefer to watch?** The **[DataCertLab PL-900 video course on Udemy](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-exam-prep/?referralCode=460CC1C3F4D64A45DBC9)** teaches the same exam in short lectures, with quizzes and 2 practice tests.
 
 <!-- /dcl:links:details -->
 
@@ -316,3 +318,23 @@ answer.
 - [Exam duration and exam experience](https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience)
 - [Exam sandbox](https://aka.ms/examdemo): try the exam interface and question formats
 - [Power Apps Developer Plan](https://learn.microsoft.com/en-us/power-platform/developer/plan)
+
+<!-- dcl:links:end — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
+
+---
+
+## 🎯 Practice for the PL-900 exam
+
+The **DataCertLab PL-900 Practice Tests** are built from the same blueprint as these notes, and every question comes with a full explanation. Read a domain, test yourself on it, then go back to whatever your wrong answers point at.
+
+👉 [Take the practice tests on Udemy](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-practice-tests-k/?referralCode=476A9DB9D3ADC55CD558)
+
+🎬 [Watch the video course on Udemy](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-exam-prep/?referralCode=460CC1C3F4D64A45DBC9)
+
+> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
+
+Learn → Practice → Review → Improve
+
+[All certifications](../README.md)
+
+<!-- /dcl:links:end -->

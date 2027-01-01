@@ -210,6 +210,22 @@ Its value is that it brings together three things that normally live apart: appr
 Answers: (1) an agent, built in Copilot Studio, with SharePoint as a knowledge source and deployed to Teams; (2) by triggering a Power Automate flow as an action; (3) no, it is a starting point the maker reviews, connects and tests; (4) it knows which tool you are in and gives help for that tool.
 </details>
 
+<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
+
+---
+
+## 🎯 Test Your Knowledge
+
+Covered the domain? Test yourself with the DataCertLab PL-900 Practice Tests, then use the traps below as your last check.
+
+👉 [Practice on Udemy](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-practice-tests-k/?referralCode=476A9DB9D3ADC55CD558)
+
+> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
+
+Learn → Practice → Review → Improve
+
+<!-- /dcl:links:practice -->
+
 ---
 
 ## Traps worth carrying into the exam
@@ -228,6 +244,6 @@ Answers: (1) an agent, built in Copilot Studio, with SharePoint as a knowledge s
 
 ---
 
-[← PL-900 exam overview](README.md) · [All certifications](../README.md)
+[🎯 PL-900 Practice Tests on Udemy](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-practice-tests-k/?referralCode=476A9DB9D3ADC55CD558) · [🎬 PL-900 video course on Udemy](https://www.udemy.com/course/dcl-pl-900-microsoft-power-platform-fundamentals-exam-prep/?referralCode=460CC1C3F4D64A45DBC9) · [← PL-900 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->
