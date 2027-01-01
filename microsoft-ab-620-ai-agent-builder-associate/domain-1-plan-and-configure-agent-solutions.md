@@ -474,6 +474,22 @@ Admins gate model availability. Preview and experimental models need the environ
 Answers: (1) no, it became read-only at the first save; (2) no, memory can't grant permissions; (3) no, launch on a generally available model; (4) not unless external models are turned on separately.
 </details>
 
+<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
+
+---
+
+## 🎯 Test Your Knowledge
+
+Covered the domain? Test yourself with the DataCertLab AB-620 Practice Tests, then use the traps below as your last check.
+
+👉 [Practice on Udemy](https://www.udemy.com/course/dcl-ab-620-microsoft-ai-agent-builder-associate-practice-tests/?referralCode=334986322F5128A48C93)
+
+> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
+
+Learn → Practice → Review → Improve
+
+<!-- /dcl:links:practice -->
+
 ---
 
 ## Traps worth carrying into the exam
@@ -498,6 +514,6 @@ Answers: (1) no, it became read-only at the first save; (2) no, memory can't gra
 
 ---
 
-[← AB-620 exam overview](README.md) · [All certifications](../README.md)
+[🎯 AB-620 Practice Tests on Udemy](https://www.udemy.com/course/dcl-ab-620-microsoft-ai-agent-builder-associate-practice-tests/?referralCode=334986322F5128A48C93) · [← AB-620 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

@@ -505,6 +505,22 @@ Pipelines can't deploy to another tenant; use Azure DevOps or GitHub Actions for
 Answers: (1) no, it's the source, never a stage; (2) the package test received; (3) delegated deployment as a service principal; (4) the stage owner; (5) no, Azure DevOps or GitHub Actions for Power Platform.
 </details>
 
+<!-- dcl:links:practice — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
+
+---
+
+## 🎯 Test Your Knowledge
+
+Covered the domain? Test yourself with the DataCertLab AB-620 Practice Tests, then use the traps below as your last check.
+
+👉 [Practice on Udemy](https://www.udemy.com/course/dcl-ab-620-microsoft-ai-agent-builder-associate-practice-tests/?referralCode=334986322F5128A48C93)
+
+> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
+
+Learn → Practice → Review → Improve
+
+<!-- /dcl:links:practice -->
+
 ---
 
 ## Traps worth carrying into the exam
@@ -530,6 +546,6 @@ Answers: (1) no, it's the source, never a stage; (2) the package test received; 
 
 ---
 
-[← AB-620 exam overview](README.md) · [All certifications](../README.md)
+[🎯 AB-620 Practice Tests on Udemy](https://www.udemy.com/course/dcl-ab-620-microsoft-ai-agent-builder-associate-practice-tests/?referralCode=334986322F5128A48C93) · [← AB-620 exam overview](README.md) · [All certifications](../README.md)
 
 <!-- /dcl:links:footer -->

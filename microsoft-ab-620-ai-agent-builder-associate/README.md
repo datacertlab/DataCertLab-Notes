@@ -44,7 +44,7 @@ agent with knowledge, instructions and tools.
 
 <!-- dcl:links:details — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
 
-> 🎯 **Practice tests for AB-620 are coming soon.** · [All certifications](../README.md)
+> 🎯 **Ready to test yourself?** The **[DataCertLab AB-620 Practice Tests on Udemy](https://www.udemy.com/course/dcl-ab-620-microsoft-ai-agent-builder-associate-practice-tests/?referralCode=334986322F5128A48C93)** are built from the same exam blueprint as these notes, with a full explanation for every question.
 
 <!-- /dcl:links:details -->
 
@@ -324,3 +324,21 @@ the outline objective it tests and links the Microsoft Learn page behind the ans
 - [Exam duration and exam experience](https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience)
 - [Practice assessment on AI Skills Navigator](http://aka.ms/AB620-PA): sign-in required
 - [Exam sandbox](https://aka.ms/examdemo): try the exam interface and question formats
+
+<!-- dcl:links:end — managed by Github-Tools/sync_course_links.py; edit course_links.json, not this block -->
+
+---
+
+## 🎯 Practice for the AB-620 exam
+
+The **DataCertLab AB-620 Practice Tests** are built from the same blueprint as these notes, and every question comes with a full explanation. Read a domain, test yourself on it, then go back to whatever your wrong answers point at.
+
+👉 [Take the practice tests on Udemy](https://www.udemy.com/course/dcl-ab-620-microsoft-ai-agent-builder-associate-practice-tests/?referralCode=334986322F5128A48C93)
+
+> 💡 **Tip:** Open the link in a new tab to keep these notes open for reference.
+
+Learn → Practice → Review → Improve
+
+[All certifications](../README.md)
+
+<!-- /dcl:links:end -->
